@@ -28,3 +28,6 @@ Building real-world projects over theory
  Current Focus
 Strengthening JavaScript fundamentals deeply
 Completing and refining portfolio-ready projects.
+
+ Problem-Solving Approach
+I break down complex problems into smaller logical steps and build solutions incrementally, focusing on clarity and efficiency.
